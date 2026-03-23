@@ -1,0 +1,19 @@
+@import "tailwindcss";
+/* Chrome, Edge, Safari */
+::-webkit-scrollbar {
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 999px;
+}
+
+/* Ou esconder totalmente */
+::-webkit-scrollbar {
+  display: none;
+}

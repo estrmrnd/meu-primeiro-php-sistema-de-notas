@@ -1,0 +1,102 @@
+[
+    {
+        "id": 2,
+        "nome": "Fran Rodrigues",
+        "notas": [
+            10,
+            9.6,
+            8
+        ],
+        "media": 9.200000000000001
+    },
+    {
+        "id": 3,
+        "nome": "Tainara Ramos",
+        "notas": [
+            8,
+            8.9,
+            7
+        ],
+        "media": 7.966666666666666
+    },
+    {
+        "id": 4,
+        "nome": "Nicolas Barbosa",
+        "notas": [
+            6,
+            9,
+            7.6
+        ],
+        "media": 7.533333333333334
+    },
+    {
+        "id": 5,
+        "nome": "Mariane de Oliveira",
+        "notas": [
+            6,
+            7,
+            5
+        ],
+        "media": 6
+    },
+    {
+        "id": 6,
+        "nome": "Ingrid Ramos",
+        "notas": [
+            6,
+            8,
+            6
+        ],
+        "media": 6.666666666666667
+    },
+    {
+        "id": 7,
+        "nome": "Matheus Miu",
+        "notas": [
+            5,
+            9,
+            6
+        ],
+        "media": 6.666666666666667
+    },
+    {
+        "id": 8,
+        "nome": "Miguel Montojos",
+        "notas": [
+            3,
+            4,
+            1
+        ],
+        "media": 2.6666666666666665
+    },
+    {
+        "id": 9,
+        "nome": "Jorge Oliveira",
+        "notas": [
+            6,
+            8,
+            7
+        ],
+        "media": 7
+    },
+    {
+        "id": 11,
+        "nome": "Ariel Viana",
+        "notas": [
+            7,
+            3,
+            4.5
+        ],
+        "media": 4.833333333333333
+    },
+    {
+        "id": 12,
+        "nome": "Matheus Araújo",
+        "notas": [
+            7,
+            7,
+            6
+        ],
+        "media": 6.666666666666667
+    }
+]
